@@ -12,9 +12,9 @@ Il sito fornisce informazioni di contatto che consentono agli utenti di contatta
   
 **Algoritmi genetici**
 
-  L'ultima versione dell'applicazione per iOS: 1.5(1)
+  L'ultima versione dell'applicazione per iOS: 1.6(1)
 
-  Prossimo aggiornamento iOS: 1.6
+  Prossimo aggiornamento iOS: 1.7
   
 ### Contatto
 
