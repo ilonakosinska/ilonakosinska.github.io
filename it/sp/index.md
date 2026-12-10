@@ -12,9 +12,9 @@ Il sito fornisce informazioni di contatto che consentono agli utenti di contatta
   
 **Processi Stocastici**
 
-  L'ultima versione dell'applicazione per iOS: 1.0(1)
+  L'ultima versione dell'applicazione per iOS: 1.1(2)
 
-  Prossimo aggiornamento iOS: 1.1(1)
+  Prossimo aggiornamento iOS: 1.2
   
 ### Contatto
 
