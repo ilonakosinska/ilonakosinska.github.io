@@ -12,9 +12,9 @@ El sitio proporciona información de contacto que permite a los usuarios ponerse
 
 **Procesos Estocásticos**
 
-La última versión de la aplicación para iOS: 1.0(1)
+La última versión de la aplicación para iOS: 1.1(2)
   
-La próxima actualización de la aplicación para iOS: 1.1(1)
+La próxima actualización de la aplicación para iOS: 1.2
   
 ### Contacto
 
