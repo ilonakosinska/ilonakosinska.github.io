@@ -12,9 +12,9 @@ Die Website bietet Kontaktinformationen, die es Benutzern ermöglichen, mich zu 
 
 **Stochastische Prozesse**
 
-  Letzte Version der Anwendung für iOS: 1.0(1)
+  Letzte Version der Anwendung für iOS: 1.1(2)
 
-  Nächstes iOS-Update: 1.1(1)
+  Nächstes iOS-Update: 1.2
    
 ### Kontakt
 
